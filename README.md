@@ -8,8 +8,12 @@
   <a href="https://www.linkedin.com/in/sidhant-chaurasiya-9b0a96299/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://medium.com/@sidhantchaurasiya12">Medium</a> &nbsp;·&nbsp;
   <a href="https://tryhackme.com/p/forensicscat">TryHackMe</a> &nbsp;·&nbsp;
-  <a href="https://profile.hackthebox.com/profile/019c404a-8548-717e-8bbc-85d06be3582a">Hack The Box</a> &nbsp;·&nbsp;
-  <a href="mailto:sidhantchaurasiya12@gmail.com">Email</a>
+  <a href="https://profile.hackthebox.com/profile/019c404a-8548-717e-8bbc-85d06be3582a">Hack The Box</a>
+</p>
+
+<p align="center">
+  <b>Email:</b> <a href="mailto:sidhantchaurasiya12@gmail.com">sidhantchaurasiya12@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sidhantchaurasiya12@gmail.com">Write in Gmail</a>
 </p>
 
 I find security flaws in real software and build tools that help defend against them. I'm studying BSc (Hons) Computer Science & IT, specialising in Cyber Security and Digital Forensics.
