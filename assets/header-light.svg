@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-labelledby="t d">
+<title id="t">Sidhant Kumar Chaurasiya</title>
+<desc id="d">Vulnerability research, SOC operations and digital forensics. 2 published CVEs, top 1% on TryHackMe, level 38 on Hack The Box, 291st of 5,637 teams in Holmes CTF 2026.</desc>
+<defs><linearGradient id="g" x1="690" x2="1040" gradientUnits="userSpaceOnUse"><stop stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<mask id="m"><rect width="1200" height="380" fill="url(#g)"/></mask><clipPath id="c"><rect width="1200" height="380" rx="10"/></clipPath></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}</style>
+<g clip-path="url(#c)"><rect width="1200" height="380" fill="#f7f9fc"/>
+<g mask="url(#m)">
+<path d="M1189 236L1125 236" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1189 236L1221 151" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1189 236L1127 185" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1172 3L1214 78" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1172 3L1131 33" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1172 3L1078 -19" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1172 3L1217 -20" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1010 94L976 15" stroke="#c8651b" stroke-width="1.6"/>
+<path d="M1010 94L1073 94" stroke="#c8651b" stroke-width="1.6"/>
+<path d="M1010 94L1045 148" stroke="#c8651b" stroke-width="1.6"/>
+<path d="M1010 94L1037 29" stroke="#c8651b" stroke-width="1.6"/>
+<path d="M1010 94L944 101" stroke="#c8651b" stroke-width="1.6"/>
+<path d="M976 15L1037 29" stroke="#c3d0de" stroke-width="1"/>
+<path d="M976 15L914 46" stroke="#c3d0de" stroke-width="1"/>
+<path d="M794 100L749 150" stroke="#c3d0de" stroke-width="1"/>
+<path d="M794 100L800 164" stroke="#c3d0de" stroke-width="1"/>
+<path d="M794 100L828 55" stroke="#c3d0de" stroke-width="1"/>
+<path d="M703 3L752 7" stroke="#c3d0de" stroke-width="1"/>
+<path d="M703 3L711 54" stroke="#c3d0de" stroke-width="1"/>
+<path d="M703 3L727 108" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1073 94L1113 139" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1073 94L1045 148" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1073 94L1131 33" stroke="#c3d0de" stroke-width="1"/>
+<path d="M967 178L985 228" stroke="#c3d0de" stroke-width="1"/>
+<path d="M967 178L944 101" stroke="#c3d0de" stroke-width="1"/>
+<path d="M967 178L917 200" stroke="#c3d0de" stroke-width="1"/>
+<path d="M884 -4L830 9" stroke="#c3d0de" stroke-width="1"/>
+<path d="M884 -4L828 55" stroke="#c3d0de" stroke-width="1"/>
+<path d="M884 -4L914 46" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1113 139L1156 114" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1113 139L1081 185" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1113 139L1127 185" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1045 148L1081 185" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1214 78L1156 114" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1214 78L1221 151" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1214 78L1217 -20" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1037 29L1078 -19" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1131 33L1078 -19" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1131 33L1217 -20" stroke="#c3d0de" stroke-width="1"/>
+<path d="M752 7L711 54" stroke="#c3d0de" stroke-width="1"/>
+<path d="M752 7L830 9" stroke="#c3d0de" stroke-width="1"/>
+<path d="M711 54L727 108" stroke="#c3d0de" stroke-width="1"/>
+<path d="M869 80L870 131" stroke="#c3d0de" stroke-width="1"/>
+<path d="M869 80L944 101" stroke="#c3d0de" stroke-width="1"/>
+<path d="M869 80L828 55" stroke="#c3d0de" stroke-width="1"/>
+<path d="M869 80L914 46" stroke="#c3d0de" stroke-width="1"/>
+<path d="M830 9L828 55" stroke="#c3d0de" stroke-width="1"/>
+<path d="M985 228L1061 243" stroke="#c3d0de" stroke-width="1"/>
+<path d="M985 228L917 200" stroke="#c3d0de" stroke-width="1"/>
+<path d="M780 243L703 199" stroke="#c3d0de" stroke-width="1"/>
+<path d="M780 243L800 164" stroke="#c3d0de" stroke-width="1"/>
+<path d="M780 243L750 203" stroke="#c3d0de" stroke-width="1"/>
+<path d="M703 199L749 150" stroke="#c3d0de" stroke-width="1"/>
+<path d="M703 199L700 145" stroke="#c3d0de" stroke-width="1"/>
+<path d="M703 199L750 203" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1061 243L1125 236" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1061 243L1081 185" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1125 236L1127 185" stroke="#c3d0de" stroke-width="1"/>
+<path d="M875 221L870 131" stroke="#c3d0de" stroke-width="1"/>
+<path d="M875 221L800 164" stroke="#c3d0de" stroke-width="1"/>
+<path d="M875 221L917 200" stroke="#c3d0de" stroke-width="1"/>
+<path d="M749 150L800 164" stroke="#c3d0de" stroke-width="1"/>
+<path d="M749 150L700 145" stroke="#c3d0de" stroke-width="1"/>
+<path d="M749 150L727 108" stroke="#c3d0de" stroke-width="1"/>
+<path d="M749 150L750 203" stroke="#c3d0de" stroke-width="1"/>
+<path d="M870 131L944 101" stroke="#c3d0de" stroke-width="1"/>
+<path d="M870 131L800 164" stroke="#c3d0de" stroke-width="1"/>
+<path d="M944 101L914 46" stroke="#c3d0de" stroke-width="1"/>
+<path d="M800 164L750 203" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1156 114L1221 151" stroke="#c3d0de" stroke-width="1"/>
+<path d="M700 145L727 108" stroke="#c3d0de" stroke-width="1"/>
+<path d="M1081 185L1127 185" stroke="#c3d0de" stroke-width="1"/>
+<circle cx="1189" cy="236" r="3" fill="#8ca3bb"/>
+<circle cx="1172" cy="3" r="3" fill="#8ca3bb"/>
+<circle cx="1010" cy="94" r="6.5" fill="#c8651b"/><circle cx="1010" cy="94" r="15" fill="none" stroke="#c8651b" stroke-width="1.4"/>
+<circle cx="976" cy="15" r="3" fill="#8ca3bb"/>
+<circle cx="794" cy="100" r="3" fill="#8ca3bb"/>
+<circle cx="703" cy="3" r="3" fill="#8ca3bb"/>
+<circle cx="1073" cy="94" r="3" fill="#8ca3bb"/>
+<circle cx="967" cy="178" r="3" fill="#8ca3bb"/>
+<circle cx="884" cy="-4" r="3" fill="#8ca3bb"/>
+<circle cx="1113" cy="139" r="3" fill="#8ca3bb"/>
+<circle cx="1045" cy="148" r="3" fill="#8ca3bb"/>
+<circle cx="1214" cy="78" r="3" fill="#8ca3bb"/>
+<circle cx="1037" cy="29" r="3" fill="#8ca3bb"/>
+<circle cx="1131" cy="33" r="3" fill="#8ca3bb"/>
+<circle cx="752" cy="7" r="3" fill="#8ca3bb"/>
+<circle cx="711" cy="54" r="3" fill="#8ca3bb"/>
+<circle cx="869" cy="80" r="3" fill="#8ca3bb"/>
+<circle cx="830" cy="9" r="3" fill="#8ca3bb"/>
+<circle cx="985" cy="228" r="3" fill="#8ca3bb"/>
+<circle cx="780" cy="243" r="3" fill="#8ca3bb"/>
+<circle cx="703" cy="199" r="3" fill="#8ca3bb"/>
+<circle cx="1061" cy="243" r="3" fill="#8ca3bb"/>
+<circle cx="1125" cy="236" r="3" fill="#8ca3bb"/>
+<circle cx="875" cy="221" r="3" fill="#8ca3bb"/>
+<circle cx="749" cy="150" r="3" fill="#8ca3bb"/>
+<circle cx="870" cy="131" r="3" fill="#8ca3bb"/>
+<circle cx="944" cy="101" r="3" fill="#8ca3bb"/>
+<circle cx="1078" cy="-19" r="3" fill="#8ca3bb"/>
+<circle cx="800" cy="164" r="3" fill="#8ca3bb"/>
+<circle cx="1156" cy="114" r="3" fill="#8ca3bb"/>
+<circle cx="917" cy="200" r="3" fill="#8ca3bb"/>
+<circle cx="828" cy="55" r="3" fill="#8ca3bb"/>
+<circle cx="1221" cy="151" r="3" fill="#8ca3bb"/>
+<circle cx="700" cy="145" r="3" fill="#8ca3bb"/>
+<circle cx="1081" cy="185" r="3" fill="#8ca3bb"/>
+<circle cx="914" cy="46" r="3" fill="#8ca3bb"/>
+<circle cx="727" cy="108" r="3" fill="#8ca3bb"/>
+<circle cx="750" cy="203" r="3" fill="#8ca3bb"/>
+<circle cx="1217" cy="-20" r="3" fill="#8ca3bb"/>
+<circle cx="1127" cy="185" r="3" fill="#8ca3bb"/>
+</g><rect y="262" width="1200" height="118" fill="#ffffff"/><path d="M0 262H1200" stroke="#d5dde6"/>
+<text x="52" y="124" font-size="52" font-weight="650" letter-spacing="-.8" fill="#14202d">Sidhant Kumar Chaurasiya</text>
+<text x="53" y="172" font-size="23" font-weight="500" fill="#1f5fa8">Vulnerability research, SOC operations and digital forensics</text>
+<text x="53" y="207" font-size="19" fill="#52657a">The British College, Kathmandu (UWE Bristol)</text>
+<text x="53" y="316" font-size="31" font-weight="650" fill="#14202d">2</text><text x="53" y="346" font-size="17.5" fill="#52657a">Published CVEs</text>
+<path d="M314 288V354" stroke="#d5dde6"/><text x="340" y="316" font-size="31" font-weight="650" fill="#14202d">Top 1%</text><text x="340" y="346" font-size="17.5" fill="#52657a">TryHackMe, global</text>
+<path d="M601 288V354" stroke="#d5dde6"/><text x="627" y="316" font-size="31" font-weight="650" fill="#14202d">Level 38</text><text x="627" y="346" font-size="17.5" fill="#52657a">Hack The Box</text>
+<path d="M888 288V354" stroke="#d5dde6"/><text x="914" y="316" font-size="31" font-weight="650" fill="#14202d">291 of 5,637</text><text x="914" y="346" font-size="17.5" fill="#52657a">Holmes CTF 2026, team</text>
+</g><rect x=".5" y=".5" width="1199" height="379" rx="9.5" fill="none" stroke="#d5dde6"/></svg>

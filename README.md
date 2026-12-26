@@ -1,34 +1,79 @@
-<img src="assets/header.svg" width="100%" alt="Sidhant Kumar Chaurasiya. Vulnerability Researcher and SOC Analyst in training. 2 published CVEs, top 1% on TryHackMe, level 38 on Hack The Box, 291st of 5,637 teams in Holmes CTF 2026.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Sidhant Kumar Chaurasiya. Vulnerability research, SOC operations and digital forensics. 2 published CVEs, top 1% on TryHackMe, level 38 on Hack The Box, 291st of 5,637 teams in Holmes CTF 2026.">
+</picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sidhant-chaurasiya-9b0a96299/"><img src="https://img.shields.io/badge/LinkedIn-Connect-1f6feb?style=flat-square" alt="LinkedIn"></a>
-  <a href="https://csidhant.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-1f6feb?style=flat-square" alt="Portfolio"></a>
-  <a href="https://medium.com/@sidhantchaurasiya12"><img src="https://img.shields.io/badge/Medium-Read-1f6feb?style=flat-square" alt="Medium"></a>
-  <a href="https://tryhackme.com/p/forensicscat"><img src="https://img.shields.io/badge/TryHackMe-Profile-1f6feb?style=flat-square" alt="TryHackMe"></a>
-  <a href="https://profile.hackthebox.com/profile/019c404a-8548-717e-8bbc-85d06be3582a"><img src="https://img.shields.io/badge/Hack%20The%20Box-Profile-1f6feb?style=flat-square" alt="Hack The Box"></a>
-  <a href="mailto:sidhantchaurasiya12@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-1f6feb?style=flat-square" alt="Email"></a>
+  <a href="https://csidhant.github.io/Portfolio/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/sidhant-chaurasiya-9b0a96299/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://medium.com/@sidhantchaurasiya12">Medium</a> &nbsp;·&nbsp;
+  <a href="https://tryhackme.com/p/forensicscat">TryHackMe</a> &nbsp;·&nbsp;
+  <a href="https://profile.hackthebox.com/profile/019c404a-8548-717e-8bbc-85d06be3582a">Hack The Box</a> &nbsp;·&nbsp;
+  <a href="mailto:sidhantchaurasiya12@gmail.com">Email</a>
 </p>
 
-I find security flaws in real software and build tools that help defend against them. I'm studying BSc (Hons) Computer Science & IT, specialising in Cyber Security and Digital Forensics, at The British College, Kathmandu (UWE Bristol).
+I find security flaws in real software and build tools that help defend against them. I'm studying BSc (Hons) Computer Science & IT, specialising in Cyber Security and Digital Forensics.
 
-**Open to:** cybersecurity internships and junior SOC analyst roles in Kathmandu, Lalitpur or remote.
+> **Available for cybersecurity internships and junior SOC analyst roles** in Kathmandu, Lalitpur or remote.
 
 ## Vulnerability research
 
-| Finding | Details |
-|---|---|
-| [**CVE-2026-100681**](https://www.cve.org/CVERecord?id=CVE-2026-100681)<br>Budibase | Unauthenticated server-side request forgery in the Teams webhook that could leak OAuth tokens.<br>**Credited reporter.** Fixed in 3.45.0. [Advisory](https://github.com/Budibase/budibase/security/advisories/GHSA-942w-fccr-8r3c) |
-| [**CVE-2026-112887**](https://www.cve.org/CVERecord?id=CVE-2026-112887)<br>Gitea | Missing authorization that let workflow job tokens list every private repository on an instance.<br>**Credited reporter.** Fixed in 28.3.0. [Advisory](https://github.com/go-gitea/gitea/security/advisories/GHSA-8r36-6j2c-3gmv) |
-| **VULN-219264**<br>Microsoft PowerShell | Path traversal in Windows CAB extraction.<br>**Confirmed and fixed by Microsoft.** Closed as a duplicate of an earlier report. [Write-up](https://medium.com/@sidhantchaurasiya12/when-a-security-fix-misses-an-extraction-path-investigating-a-powershell-windows-cab-path-02369e81239a) |
+**[CVE-2026-100681](https://www.cve.org/CVERecord?id=CVE-2026-100681)** in Budibase<br>
+Unauthenticated server-side request forgery in the Teams webhook that could leak OAuth tokens.<br>
+<sub>Credited reporter. Fixed in 3.45.0. [Read the advisory](https://github.com/Budibase/budibase/security/advisories/GHSA-942w-fccr-8r3c)</sub>
+
+**[CVE-2026-112887](https://www.cve.org/CVERecord?id=CVE-2026-112887)** in Gitea<br>
+Missing authorization that let workflow job tokens list every private repository on an instance.<br>
+<sub>Credited reporter. Fixed in 28.3.0. [Read the advisory](https://github.com/go-gitea/gitea/security/advisories/GHSA-8r36-6j2c-3gmv)</sub>
+
+**VULN-219264** in Microsoft PowerShell<br>
+Path traversal in Windows CAB extraction.<br>
+<sub>Confirmed and fixed by Microsoft. Closed as a duplicate of an earlier report. [Read the write-up](https://medium.com/@sidhantchaurasiya12/when-a-security-fix-misses-an-extraction-path-investigating-a-powershell-windows-cab-path-02369e81239a)</sub>
 
 ## Featured projects
 
-| Project | What it does |
-|---|---|
-| [**ForenSOC**](https://github.com/csidhant/ForenSOC) | SOC and digital forensics platform, in active development: Sigma detection, PCAP analysis, YARA scanning, Volatility 3 memory analysis, and case and evidence management.<br><sub>Python, FastAPI, React, TypeScript, PostgreSQL</sub> |
-| [**SOC Dashboard**](https://github.com/csidhant/SOC_project) | Captures live traffic or replays PCAPs, detects threats with rules and Isolation Forest, and maps alerts to MITRE ATT&CK.<br><sub>Python, Streamlit, Scapy, scikit-learn, Docker</sub> |
-| [**TriageLens**](https://github.com/csidhant/The-TriageLens) | University research on AI-assisted vulnerability triage. Grounding answers in evidence cut unsupported AI claims from 46.9% to 17.4% across 50 hand-labelled findings.<br><sub>Python, Flask, OWASP ZAP, local LLM</sub> |
-| [**Sentinel Login Guard**](https://github.com/csidhant/sentinel-login-guard) | Team prototype that scores login risk and recommends Allow, Challenge or Block. Built for the eSewa x WWF Hackathon 2026.<br><sub>Node.js, Express, React, MongoDB</sub> |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [ForenSOC](https://github.com/csidhant/ForenSOC)
+
+SOC and digital forensics platform, in active development. Combines Sigma detection, PCAP analysis, YARA scanning, Volatility 3 memory analysis and evidence management.
+
+<sub>Python, FastAPI, React, TypeScript, PostgreSQL</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [SOC Dashboard](https://github.com/csidhant/SOC_project)
+
+Captures live traffic or replays PCAPs, detects threats with rules and Isolation Forest, and maps alerts to MITRE ATT&amp;CK.
+
+<sub>Python, Streamlit, Scapy, scikit-learn, Docker</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [TriageLens](https://github.com/csidhant/The-TriageLens)
+
+University research on AI-assisted vulnerability triage. Grounding answers in evidence cut unsupported AI claims from 46.9% to 17.4% across 50 hand-labelled findings.
+
+<sub>Python, Flask, OWASP ZAP, local LLM</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [Sentinel Login Guard](https://github.com/csidhant/sentinel-login-guard)
+
+Team prototype that scores login risk and recommends Allow, Challenge or Block. Built for the eSewa x WWF Hackathon 2026.
+
+<sub>Node.js, Express, React, MongoDB</sub>
+
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>Earlier projects</b></summary>
@@ -40,14 +85,15 @@ I find security flaws in real software and build tools that help defend against 
 
 </details>
 
-## Skills and tools
+## Core skills
 
-| Area | Skills and tools |
-|---|---|
-| **Security operations** | Wazuh, Splunk, ELK, Suricata, Zeek, Sigma, alert triage, log analysis, incident response, MITRE ATT&CK |
-| **Vulnerability assessment** | Burp Suite, OWASP ZAP, Nmap, Metasploit, OWASP Top 10, source code review, responsible disclosure |
-| **Digital forensics** | Autopsy, FTK Imager, Volatility 3, Belkasoft, Windows Event Logs, Wireshark, YARA |
-| **Development** | Python, JavaScript, TypeScript, C++, React, Node.js, FastAPI, Docker, Git, Linux |
+**Security operations:** Wazuh, Splunk, ELK, Suricata, Zeek, Sigma, alert triage, log analysis, incident response, MITRE ATT&CK
+
+**Vulnerability assessment:** Burp Suite, OWASP ZAP, Nmap, Metasploit, OWASP Top 10, source code review, responsible disclosure
+
+**Digital forensics:** Autopsy, FTK Imager, Volatility 3, Belkasoft, Windows Event Logs, Wireshark, YARA
+
+**Development:** Python, JavaScript, TypeScript, C++, React, Node.js, FastAPI, Docker, Git, Linux
 
 ## Writing
 
